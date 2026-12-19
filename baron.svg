@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 230">
+<title>Барон, медведь-путешественник</title>
+<defs>
+<filter id="sticker" x="-20%" y="-20%" width="140%" height="140%">
+<feMorphology in="SourceAlpha" operator="dilate" radius="5" result="edge"/>
+<feFlood flood-color="#fffdf7"/><feComposite in2="edge" operator="in"/>
+<feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g filter="url(#sticker)" stroke="#45251e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="#ad6137">
+<path d="M56 133Q26 149 19 180Q17 200 39 191L62 174"/>
+<path d="M106 137Q150 139 163 100Q165 86 173 87Q179 89 178 98Q196 81 202 103Q210 125 178 151Q157 171 130 171"/>
+<path d="M173 116Q176 106 184 109Q196 116 185 122Q172 127 173 116" fill="#673427" stroke="none"/>
+<g fill="#673427" stroke="none"><circle cx="174" cy="104" r="3"/><circle cx="183" cy="101" r="3"/><circle cx="192" cy="106" r="3"/></g>
+<path d="M59 128Q29 170 46 201Q57 219 87 209Q111 219 139 205Q156 191 131 133Z"/>
+<ellipse cx="93" cy="178" rx="33" ry="28" fill="#e5a464" stroke="none"/>
+<path d="M49 183Q19 178 26 205Q32 223 73 212Q78 197 49 183M134 182Q161 174 158 201Q155 222 113 213Q107 196 134 182"/>
+<path fill="#285eac" d="M117 142Q147 162 178 148L171 161L184 170Q151 189 111 152Z"/>
+<path fill="#245696" d="M51 118Q77 138 132 118Q148 133 136 144Q89 166 48 142Q39 133 51 118"/>
+<path d="M62 137Q92 149 133 133" fill="none" stroke="#92cef7"/>
+<circle cx="44" cy="60" r="25"/><circle cx="137" cy="54" r="25"/>
+<g fill="#693328" stroke="none"><circle cx="44" cy="60" r="14"/><circle cx="137" cy="54" r="14"/></g>
+<path d="M33 87Q37 34 92 33Q147 29 156 82Q170 130 101 138Q20 140 33 87"/>
+<ellipse cx="100" cy="105" rx="35" ry="26" fill="#ffd49b" stroke="none"/>
+<g fill="#321d1c" stroke="none"><ellipse cx="70" cy="85" rx="6" ry="8"/><ellipse cx="128" cy="81" rx="6" ry="8"/>
+<path d="M86 96Q86 86 111 89Q122 93 101 105Q94 105 86 96"/></g>
+<path d="M101 103V109Q92 119 85 109M101 109Q111 118 117 107M62 72L69 69M126 66L133 68" fill="none" stroke-width="3"/>
+<path d="M49 100L58 99M141 95L147 94" stroke="#f49272" stroke-width="6"/>
+<path d="M65 27L57 15Q56 8 64 10L73 23" fill="#ef5627"/>
+<path d="M33 47Q4 38 35 25Q71 7 110 26Q124 31 117 43L46 58Z" fill="#ff6526"/>
+<path d="M42 47Q80 34 118 37L119 48Q74 49 46 59Z" fill="#ed491c"/>
+<path d="M39 34Q50 27 62 26" stroke="#ffb365" fill="none"/>
+<g transform="translate(15 167) rotate(-8)">
+<rect x="17" y="0" width="23" height="16" rx="5" fill="#874426"/>
+<rect y="9" width="60" height="40" rx="6" fill="#e79a3d"/>
+<path d="M11 10V48M49 10V48" stroke="#71381e" stroke-width="5"/>
+<path d="M20 22H40V36H20Z" fill="white" stroke="none"/>
+<path d="M20 24H40" stroke="#e44126"/><path d="M20 34H40" stroke="#22549f"/>
+</g></g></svg>

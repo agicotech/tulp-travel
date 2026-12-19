@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tulp — Виртуальный переезд в Нидерланды</title>
+<meta name="description" content="Четыре виртуальные прогулки по Нидерландам. Каналы Амстердама, мельницы Заансе-Сханса, лодки Гитхорна и весна в Кёкенхофе.">
+<link rel="icon" href="baron.svg">
+<link rel="stylesheet" href="style.css">
+<body id="top">
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
+<symbol id="tulip" viewBox="0 0 40 48"><path d="M3 2Q10 3 14 9L20 0L26 9Q30 3 37 2V13A17 17 0 0 1 3 13Z M1 30Q17 30 20 46Q23 30 39 30Q36 48 20 48Q4 48 1 30" fill="#ef5526"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12H21M13 4L21 12L13 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+<header class="wrap"><a class="brand" href="#top"><svg><use href="#tulip"/></svg>Tulp</a>
+<nav><a href="#trips">Маршруты</a><a href="#about">Как это работает</a><a href="#faq">Вопросы</a></nav>
+<a href="#trips" class="outline">Выбрать тур <svg><use href="#arrow"/></svg></a>
+</header>
+<main>
+<section class="hero wrap">
+<div class="intro">
+<div class="tag"><span class="flag"></span> Туроператор • Гид Барон</div>
+<h1>Виртуальный<br>переезд в<br><span>Нидерланды<svg viewBox="0 0 460 24" preserveAspectRatio="none"><path fill="#f35a2a" d="M0 19Q166 -10 452 8Q467 11 447 13Q200 6 9 23Z"/></svg></span></h1>
+<p>Утром вы дома, а через мгновение — уже у канала в Амстердаме. Выберите, где хочется побыть местным сегодня.</p>
+<a class="cta" href="#trips">Выбрать маршрут <svg><use href="#arrow"/></svg></a>
+</div>
+<div class="album">
+<img class="bear" src="baron.svg" alt="Медведь Барон в оранжевом берете машет лапой">
+<div class="photo">
+<img src="Amsterdam.jpg" alt="Лодки у домов на канале в Амстердаме" fetchpriority="high">
+<div class="caption"><span id="city" aria-live="polite">Amsterdam</span><div class="controls">
+<button aria-label="Предыдущая открытка" id="prev"><svg><use href="#arrow"/></svg></button>
+<button aria-label="Следующая открытка" id="next"><svg><use href="#arrow"/></svg></button>
+</div></div>
+</div>
+<svg class="stamp" viewBox="0 0 140 140" aria-hidden="true">
+<defs><path id="ring" d="M70 70m-51 0a51 51 0 1 1 102 0a51 51 0 1 1-102 0"/></defs>
+<g stroke="currentColor" fill="none"><circle cx="70" cy="70" r="67" stroke-width="3"/><circle cx="70" cy="70" r="43" stroke-width="2"/><circle cx="70" cy="70" r="62"/></g>
+<text fill="currentColor" font-size="12" font-weight="800" letter-spacing="2"><textPath href="#ring" textLength="318">NEDERLAND ✦ TULP ✦ NEDERLAND ✦ TULP ✦ </textPath></text>
+<g fill="currentColor"><path d="M57 92L62 65L70 59L78 65L83 92H74V80H66V92ZM44 94H96V97H44Z"/>
+<g transform="translate(70 61) rotate(34)"><path id="sail" d="M-1 0V-30H7V-11H1V0Z"/><use href="#sail" transform="rotate(90)"/><use href="#sail" transform="rotate(180)"/><use href="#sail" transform="rotate(270)"/></g></g></svg>
+</div>
+</section>
+<section id="trips"><div class="wrap">
+<div class="sectionhead"><h2>Куда отправимся?</h2><span>4 маршрута</span></div>
+<div id="cards"></div>
+</div></section>
+<section id="about" class="wrap split"><h2>Как это работает</h2>
+<div><h3>01　Выберите открытку</h3><p>В каждой — короткая прогулка с тремя остановками. Отправление в любое время, даже если у вас всего пять минут до завтрака.</p>
+<h3>02　Смените адрес</h3><p>На время прогулки обоснуйтесь у мельницы или на набережной. Читайте заметки медведя Барона и присматривайтесь к деталям на снимке.</p>
+<h3>03　Останьтесь ещё немного</h3><p>Обратный билет с открытой датой. Можно задержаться до вечера или сразу переехать в соседний город.</p></div></section>
+<section id="faq" class="wrap split"><h2>Перед поездкой</h2><div>
+<details><summary>Как сойти за местного?</summary><p>Для начала ответьте на приветствие коротким «хой» и не стойте на велодорожке. Откуда вы приехали, можно оставить при себе. Здесь куда интереснее, где вы сейчас.</p></details>
+<details><summary>Чемодан собирать?</summary><p>Только если у вас там любимые тапочки. Все наши путешествия проходят дома, а видами из окна делятся фотографы.</p></details>
+<details><summary>Сколько стоит тур?</summary><p>Все четыре прогулки бесплатны. Оставьте мелочь на кофе и пару вафель с карамелью.</p></details>
+<details><summary>Можно сменить маршрут на полпути?</summary><p>Да, закройте открытку и выберите другую. Переезд займёт пару секунд, даже с велосипедом.</p></details>
+<details><summary>Кто снял Нидерланды для открыток?</summary><p>Амстердам — <a href="https://images.unsplash.com/photo-1534351590666-13e3e96b5017">Unsplash</a>. Заансе-Сханс — <a href="https://commons.wikimedia.org/wiki/File:Zaanstad_Zaanse_Schans_22.jpg">Zairon</a>, Кёкенхоф — <a href="https://commons.wikimedia.org/wiki/File:26Y_1599_2.jpg">Urdulife</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>). Гитхорн — <a href="https://commons.wikimedia.org/wiki/File:Giethoorn_Netherlands_flckr05.jpg">PhotoBobil</a> (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>).</p></details>
+</div></section>
+</main>
+<footer class="wrap"><a class="brand" href="#top"><svg><use href="#tulip"/></svg>Tulp</a><a href="#top">Наверх ↑</a></footer>
+<dialog aria-labelledby="stop"><button id="close" aria-label="Закрыть">×</button><img alt=""><div class="note" aria-live="polite"><div class="guide"><img src="baron.svg" alt=""> <div class="tag"></div></div><h2 id="stop"></h2><p></p><button class="cta" id="walk"></button></div></dialog>
+<script src="travel.js"></script>
+</body></html>
